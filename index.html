@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunari Projects — Business development</title>
+<meta name="description" content="Lunari Projects connects people and businesses that should be working together.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #EEF0F5; --ink: #18203A; --muted: #59617A;
+    --line: #C9CFDD; --accent: #3D52A0; --moon: #E8C66A;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141A2E; --ink: #E9ECF4; --muted: #A3AAC0;
+      --line: #2E3654; --accent: #9DB0F0; --moon: #F0D68A;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    font-size: 1.125rem; line-height: 1.6;
+  }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; }
+  .logo { font-weight: 800; font-size: 1.25rem; color: var(--ink); text-decoration: none; display: flex; gap: .5rem; align-items: center; }
+  .logo span { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--moon); box-shadow: inset -.35rem 0 0 var(--bg); }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; }
+  nav a:hover, nav a:focus-visible { color: var(--ink); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .hero { padding: 5rem 0 4rem; }
+  .hero h1 { font-size: clamp(2.6rem, 7vw, 5.5rem); line-height: 1; font-weight: 800; letter-spacing: -.03em; max-width: 14ch; }
+  .hero p { color: var(--muted); max-width: 38rem; margin-top: 1.5rem; font-size: 1.25rem; }
+
+  .phases { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; padding: 3rem 0 5rem; border-top: 1px solid var(--line); }
+  .phase .moon { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--line); position: relative; overflow: hidden; margin-bottom: 1rem; }
+  .phase .moon::after { content: ""; position: absolute; inset: 0; background: var(--moon); border-radius: 50%; transform: translateX(var(--shift)); }
+  .phase h2 { font-size: 1.25rem; font-weight: 600; }
+  .phase p { color: var(--muted); font-size: 1rem; }
+
+  .contact { padding: 4rem 0 5rem; border-top: 1px solid var(--line); }
+  .contact h2 { font-size: clamp(1.8rem, 4vw, 2.75rem); font-weight: 800; letter-spacing: -.02em; }
+  .contact p { color: var(--muted); margin: .75rem 0 1.75rem; max-width: 34rem; }
+  .btn { display: inline-block; background: var(--accent); color: var(--bg); padding: .85rem 1.5rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+  footer { padding: 2rem 0; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+
+  @media (max-width: 720px) {
+    .phases { grid-template-columns: 1fr 1fr; }
+    nav a:first-child { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="/"><span aria-hidden="true"></span>Lunari Projects</a>
+    <nav><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>The right introduction changes everything.</h1>
+    <p>Lunari Projects connects people and businesses that should be working together, and stays with them from first conversation to signed deal.</p>
+  </section>
+
+  <section class="phases" id="how" aria-label="How it works">
+    <div class="phase"><div class="moon" style="--shift:85%"></div><h2>Listen</h2><p>We start with what you need and who you want to reach.</p></div>
+    <div class="phase"><div class="moon" style="--shift:50%"></div><h2>Map</h2><p>I find the people and companies that fit, from my network and beyond.</p></div>
+    <div class="phase"><div class="moon" style="--shift:20%"></div><h2>Introduce</h2><p>A warm, prepared introduction, so both sides know why it matters.</p></div>
+    <div class="phase"><div class="moon" style="--shift:0%"></div><h2>Close</h2><p>I follow up until the partnership is real, not just a nice call.</p></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Looking for the right partner?</h2>
+    <p>Tell me what you’re building and who you’d like to meet. I reply within two working days.</p>
+    <a class="btn" href="mailto:hello@lunariprojects.com">Email hello@lunariprojects.com</a>
+  </section>
+
+  <footer>© 2026 Lunari Projects, Vancouver BC</footer>
+</div>
+</body>
+</html>
